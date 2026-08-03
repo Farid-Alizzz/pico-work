@@ -1,0 +1,30 @@
+# Pico/CMake build folders
+build/
+*/build/
+
+# CMake and Ninja generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled firmware
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+*.dis
+
+# VS Code local settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
